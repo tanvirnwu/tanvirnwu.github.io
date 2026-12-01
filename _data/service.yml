@@ -9,6 +9,10 @@ conferences:
     full: Conference on Robot Learning
   - name: BMVC
     full: British Machine Vision Conference
+  - name: WWW
+    full: The Web Conference
+  - name: CVPR
+    full: IEEE/CVF Conference on Computer Vision and Pattern Recognition
 journals:
   - name: IEEE Transactions on Image Processing
   - name: IEEE Journal of Biomedical and Health Informatics
