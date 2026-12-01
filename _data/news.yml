@@ -2,6 +2,11 @@
 # highlight: true gives the item an accent badge on the timeline.
 - year: 2026
   items:
+    - date: Nov 2026
+      text: "One paper is accepted at <strong>AAAI'27 (Rank A*)</strong>."
+      highlight: true
+    - date: Sept 2026
+      text: "One paper is accepted at <strong>ACCV'26 (Rank B)</strong>."
     - date: Aug 2026
       text: "Our three papers are accepted at <strong>BMVC'26 (Rank A)</strong>."
       highlight: true
@@ -84,3 +89,4 @@
   items:
     - date: Dec 2018
       text: "Completed graduation with <strong>1<sup>st</sup> Merit Position</strong> from NWU, Bangladesh."
+
