@@ -12,7 +12,10 @@ description: >-
     <p class="hero-kicker">{{ site.data.profiles.role }} · {{ site.data.profiles.affiliation }}</p>
     <h1 class="hero-title">Md Tanvir Islam</h1>
     <p class="hero-lede">
-      Researching <strong>robot manipulation</strong>, <strong>computer vision</strong>, and <strong>multimedia security</strong> with publications at AAAI, BMVC, IROS, ICCV, WACV, ACM&nbsp;MM, ACCV, and IEEE&nbsp;TII.
+      I develop intelligent visual systems for <strong>robot manipulation</strong>, <strong>computer vision</strong>, and <strong>multimedia security</strong>. My recent research focuses on geometry-aware vision-language-action models, robust robotic manipulation, and trustworthy generative AI.
+    </p>
+    <p class="hero-lede">
+      My work has appeared at AAAI, ICCV, IROS, ACM&nbsp;MM, WACV, BMVC, and ACCV, and in IEEE&nbsp;TII.
       <a class="hero-read-more" id="hero-read-more" href="#" role="button" aria-haspopup="dialog">Full bio ↬</a>
     </p>
     <p class="hero-interests">
